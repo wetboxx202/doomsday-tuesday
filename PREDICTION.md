@@ -1,3 +1,3 @@
 # The End Is Nigh: Funniest Doomsday Prediction
 
-The world ends on a Tuesday, because even the apocalypse has to wait for the weekend to finish its laundry.
+The world ends next Tuesday: the apocalypse tried Monday, but the queue for the end of days was longer than expected.
